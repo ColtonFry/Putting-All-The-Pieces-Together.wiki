@@ -1,0 +1,1 @@
+https://static.wixstatic.com/media/dad2ef_ad197e04b7544cb9b1c371b562d09c2d~mv2.jpg/v1/crop/x_297,y_433,w_1580,h_765/fill/w_328,h_158,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/Squad%208.jpg
