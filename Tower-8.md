@@ -1,0 +1,1 @@
+https://static.wixstatic.com/media/dad2ef_4d46e0315e124e53b4c82d08d03ab17b~mv2.jpg/v1/fill/w_282,h_212,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/Truck%208.jpg
