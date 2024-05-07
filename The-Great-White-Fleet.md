@@ -1,0 +1,1 @@
+https://static.wixstatic.com/media/dad2ef_371883754ed041e995461881ed2da70f~mv2.jpg/v1/fill/w_326,h_244,al_c,lg_1,q_80,enc_auto/download_edited.jpg
